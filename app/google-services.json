@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "433063080234",
+    "project_id": "notes-c982e",
+    "storage_bucket": "notes-c982e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433063080234:android:12a84e64c7baff60b8ee53",
+        "android_client_info": {
+          "package_name": "com.example.task6"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433063080234-pg7vhhg3u0k2cbkabff320pq4j3v99tl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZHwLXtuSyQHfS6aQtxyYWMv4CmFV66EY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433063080234-pg7vhhg3u0k2cbkabff320pq4j3v99tl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
